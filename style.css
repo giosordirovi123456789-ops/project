@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Lexend Deca', sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.main-container {
+    display: flex;
+    max-width: 920px;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card {
+    flex: 1;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 500px;
+}
+
+.card-icon {
+    margin-bottom: 35px;
+    width: 60px;
+    height: auto;
+}
+
+.card-title {
+    color: #fff;
+    font-size: 36px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.card-text {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 60px;
+}
+
+.card-btn {
+    background-color: #f2f2f2;
+    border: 2px solid #f2f2f2;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card-btn:hover {
+    background-color: transparent;
+    color: #f2f2f2 !important;
+}
+
+.orange-card {
+    background-color: hsl(31, 77%, 52%);
+}
+
+.teal-card {
+    background-color: hsl(184, 100%, 22%);
+}
+
+.dark-teal-card {
+    background-color: hsl(179, 100%, 13%);
+}
+
+.orange-text {
+    color: hsl(31, 77%, 52%);
+}
+
+.teal-text {
+    color: hsl(184, 100%, 22%);
+}
+
+.dark-teal-text {
+    color: hsl(179, 100%, 13%);
+}
+
+@media screen and (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+        max-width: 330px;
+    }
+    
+    .card {
+        min-height: auto;
+        padding: 35px;
+    }
+    
+    .card-text {
+        margin-bottom: 30px;
+    }
+}
